@@ -1,0 +1,118 @@
+# display name
+localizedName: Aseria
+
+mesh: {
+  type: NoiseMesh
+  seed: 453214
+  divisions: 1
+
+  color1: a2a2c2
+  color2: 22262b
+
+  radius: 0.8
+
+  # all noise properties apparently
+  octaves: 3
+  persistence: 0.8
+  scale: 1
+  mag: 1.5
+}
+
+cloudMesh: {
+  type: HexSkyMesh
+
+  seed: 412354
+  speed: 0.6
+  radius: 0.05
+  divisions: 1
+
+  color: 4662e87e
+
+  octaves: 3
+  persistence: 0.7
+  scl: 1 # no idea why it's shortened but it means scale
+  thresh: 0.4 # you know what that means
+}
+
+generator: {
+  min: 1
+  max: 1
+
+  # noise properties
+  octaves: 2
+  persistence: 0.4
+  scale: 30
+  mag: 0.4
+  thresh: 1
+  foct: 3
+  fmag: 0.5
+  fscl: 50
+  fper: 0.6
+
+  # Asteroid radius range.
+  radMin: 600
+  radMax: 600
+
+  # This one is ABSOLUTELY pointless, lmao.
+  stoneChance: 0
+
+  # Terrain generation chances, in order: ice > carbon > beryl > ferric.
+  iceChance: 0.5
+  carbonChance: 1
+  berylChance: 0
+  ferricChance: 0
+}
+
+alwaysUnlocked: true
+# This determines the size of the sector grid.
+# Fun fact: The console will warn you about this "unknown" field, but it also functions properly at the same time.
+sectorSize: 1
+orbitSpacing: 12
+# Radius of this planet's sphere.
+radius: 1
+# Minimum camera zoom.
+minZoom: 0.5
+# Whether to draw the orbit.
+drawOrbit: true
+# Atmosphere offset.
+atmosphereRadIn: 0
+atmosphereRadOut: 0.3
+# Whether this can be landed on.
+accessible: true
+# Toggle day-night cycle.
+updateLighting: true
+# A number used for sector generation. If == -1, planet ID is picked instead.
+sectorSeed: -1
+
+bloom: true
+
+visible: true
+
+atmosphereColor: aaaaaaaa
+
+iconColor: 29302b
+
+hasAtmosphere: false
+
+allowWaveSimulation: false
+
+allowLaunchToNumbered: true
+
+clearSectorOnLose: true
+
+allowWaves: true
+
+icon: planet
+
+defaultCore: core-shard
+
+parent: sun
+
+solarSystem: sun
+
+launchCandidates: [] #not useful, for if the interplanetary accelerator ever gets used
+
+# items available in this planet
+itemWhitelist: [
+  copper, lead, beryllium, graphite, titanium
+]

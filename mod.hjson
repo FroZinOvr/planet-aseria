@@ -1,0 +1,10 @@
+{
+	"name": "Aseria",
+	"displayName": "Planet Aseria",
+	"author": "Fro_ZinOvr",
+	"description": "surely modding a planet will be easy",
+	"version": "0.0.1",
+	"hidden": false,
+	"minGameVersion": "154",
+	"repo": "FroZinOvr/planet-aseria"
+}
