@@ -88,7 +88,7 @@ bloom: true
 
 visible: true
 
-atmosphereColor: aaaaaaaa
+atmosphereColor: 1aaaaaaa
 
 iconColor: 29302b
 
